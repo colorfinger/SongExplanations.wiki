@@ -1,1 +1,1 @@
-Welcome to the SongExplanations wiki!
+Use the menu to the right to view song lyrics explanations in Spanish.
