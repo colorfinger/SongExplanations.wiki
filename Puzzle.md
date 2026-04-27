@@ -1,5 +1,3 @@
-# Puzzle
-
 Una canción de amor sencilla y luminosa que usa una metáfora central: la pareja como una pieza de rompecabezas que llega para completar la vida del hablante. La canción es relativamente directa en su lenguaje, pero contiene varios momentos sutiles —especialmente un juego de palabras importante con la palabra *gone*— que vale la pena explicar.
 
 ## Verso 1 / Verse 1
