@@ -207,3 +207,16 @@ Esta es la imagen final más bella de la canción. A sunrise in the rain —"un 
 
 La elección de sunrise (amanecer) y no sun (sol) es importante. Sunrise es un evento —el sol está saliendo, está empezando. Es un proceso en marcha, no un estado fijo. Esto refleja toda la canción: la paz está sucediendo, está siendo, está en proceso.
 La traducción un amanecer en la lluvia preserva la imagen perfectamente. Amanecer en español tiene la misma cualidad procesual que sunrise —es un acontecimiento, no un estado.
+
+---
+
+## Outro / Cierre
+
+> Na na na na na na na...
+> It's going to be okay.
+
+El cierre con sílabas sin sentido —na na na— es un recurso clásico de la canción popular. ¿Por qué funciona aquí?
+
+Porque después de todo lo que la canción ha dicho —sobre sanar, sobre asumir el desorden, sobre el amanecer en la lluvia—, las palabras se acaban. Lo que queda es sólo sonido: la música pura, sin contenido conceptual. Y ese sonido es paz. Es la prueba de que la canción ha llegado a su tesis: no hace falta sufrir para crear. Na na na es lo opuesto del lamento; es el sonido de alguien que está bien, que canta porque sí.
+
+Las sílabas vacías son también una invitación al oyente —son fáciles de cantar junto. La canción se vuelve comunal en su cierre: ya no es del cantante, es del que la escucha. Es una canción que se ofrece como abrazo.
