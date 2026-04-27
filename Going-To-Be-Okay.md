@@ -173,10 +173,10 @@ La traducción me jala de vuelta a casa otra vez es muy buena. Jalar en español
 
 ## Verso 3 / Verse 3
 
-Even when the night won't fade,
-And the heart still begs to stay,
-There's a sunrise in the rain,
-It's going to be okay.
+> Even when the night won't fade,
+> And the heart still begs to stay,
+> There's a sunrise in the rain,
+> It's going to be okay.
 
 **Traducción:**
 
