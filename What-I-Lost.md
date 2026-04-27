@@ -1,5 +1,3 @@
-# What I Lost
-
 Esta canción habla de la madurez prematura, de haber sido un niño con responsabilidades de adulto, y de mirar hacia atrás con una mezcla compleja de pérdida y aceptación. El título mismo —*What I Lost*— anuncia el tema: no es una canción de arrepentimiento simple, sino de balance honesto. La paradoja central, expresada en el coro, es haberse "graduado" de la adultez prematura para volver a ser, en cierto sentido, un niño.
 
 ## Verso 1 / Verse 1
