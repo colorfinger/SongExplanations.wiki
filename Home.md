@@ -8,3 +8,4 @@ This wiki contains Mexican Spanish explanations for the lyrics in the What I Los
 ### [Going To Be Okay](https://github.com/colorfinger/SongExplanations/wiki/What-I-Lost-05-%E2%80%90-Going-To-Be-Okay)
 
 ## What I Found
+### [Almost](https://github.com/colorfinger/SongExplanations/wiki/What-I-Found-01-%E2%80%90-Almost)
