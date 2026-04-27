@@ -1,5 +1,3 @@
-# Almost There
-
 ## Verso 1 / Verse 1
 
 > I love the shape of our Sunday mornings  
